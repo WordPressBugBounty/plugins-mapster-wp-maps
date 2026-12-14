@@ -46,6 +46,7 @@ function mapster_get_field_map() {
     ['config.view.manual.latitude',      'view_manual_latitude',           $FIELD_NUMBER],
     ['config.view.manual.longitude',     'view_manual_longitude',          $FIELD_NUMBER],
     ['config.view.manual.zoom',          'view_manual_zoom',               $FIELD_NUMBER],
+    ['config.view.manual.mobile_zoom',   'view_manual_zoom_mobile',        $FIELD_NUMBER],
     ['config.view.manual.pitch',         'view_manual_pitch',              $FIELD_NUMBER],
     ['config.view.manual.bearing',       'view_manual_rotation',           $FIELD_NUMBER],    // note: ACF key is view_manual_rotation
     ['config.view.padding',              'view_padding_around_bounds',     $FIELD_NUMBER],

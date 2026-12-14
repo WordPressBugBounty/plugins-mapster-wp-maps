@@ -447,6 +447,13 @@ function returnStyleJSON(  $post_id, $override  ) {
         'icgc-main'            => 'https://geoserveis.icgc.cat/contextmaps/icgc.json',
         'icgc-dark'            => 'https://geoserveis.icgc.cat/contextmaps/icgc_mapa_base_fosc.json',
         'icgc-orthophoto'      => 'https://geoserveis.icgc.cat/contextmaps/icgc_orto_estandard.json',
+        'maptoolkit-summer'    => 'https://styles.maptoolkit.org/summer.json',
+        'maptoolkit-winter'    => 'https://styles.maptoolkit.org/winter.json',
+        'maptoolkit-street'    => 'https://styles.maptoolkit.org/street.json',
+        'maptoolkit-light'     => 'https://styles.maptoolkit.org/light.json',
+        'maptoolkit-dark'      => 'https://styles.maptoolkit.org/dark.json',
+        'maptoolkit-cycling'   => 'https://styles.maptoolkit.org/cycling.json',
+        'maptoolkit-hiking'    => 'https://styles.maptoolkit.org/hiking.json',
     ];
     if ( isset( $urls[$style_id] ) ) {
         return $urls[$style_id];
@@ -827,12 +834,13 @@ function createSdkResponse(  $post_id, $feature_ids_to_load, $override = []  ) {
                 "auto_bounds"     => false,
                 "ip"              => ( $_SERVER && $_SERVER['REMOTE_ADDR'] ? $_SERVER['REMOTE_ADDR'] : false ),
                 "manual"          => array(
-                    "bounds"    => false,
-                    "latitude"  => returnNumber( get_config_field( 'view_manual_latitude', $post_id, $override ) ),
-                    "longitude" => returnNumber( get_config_field( 'view_manual_longitude', $post_id, $override ) ),
-                    "zoom"      => returnNumber( get_config_field( 'view_manual_zoom', $post_id, $override ) ),
-                    "pitch"     => returnNumber( get_config_field( 'view_manual_pitch', $post_id, $override ) ),
-                    "bearing"   => returnNumber( get_config_field( 'view_manual_rotation', $post_id, $override ) ),
+                    "bounds"      => false,
+                    "latitude"    => returnNumber( get_config_field( 'view_manual_latitude', $post_id, $override ) ),
+                    "longitude"   => returnNumber( get_config_field( 'view_manual_longitude', $post_id, $override ) ),
+                    "zoom"        => returnNumber( get_config_field( 'view_manual_zoom', $post_id, $override ) ),
+                    "mobile_zoom" => returnNumber( get_config_field( 'view_manual_zoom_mobile', $post_id, $override ) ),
+                    "pitch"       => returnNumber( get_config_field( 'view_manual_pitch', $post_id, $override ) ),
+                    "bearing"     => returnNumber( get_config_field( 'view_manual_rotation', $post_id, $override ) ),
                 ),
                 "padding"         => returnNumber( get_config_field( 'view_padding_around_bounds', $post_id, $override ) ),
                 "globe_animation" => array(

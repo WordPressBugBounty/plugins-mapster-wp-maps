@@ -3,12 +3,12 @@ Contributors: tempranova, mapster
 Donate link: https://wpmaps.mapster.me/
 Tags: mapbox, maplibre, google maps, store locator, geojson
 Requires at least: 5.0.0
-Tested up to: 7.1
-Stable tag: 2.0.7
+Tested up to: 7.2
+Stable tag: 2.0.9
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-The friendly way to build real Mapbox, MapLibre, or Google maps in WordPress — store locators, GeoJSON data, custom popups, and more. No API key needed to start.
+Build real Mapbox, MapLibre, or Google maps in WordPress — store locators, popups, and GeoJSON data. No API key needed to start.
 
 == Description ==
 
@@ -274,6 +274,10 @@ Email us at [https://mapster.me](https://mapster.me), post a [feature request](h
 8. The Mapmaker editor, building a map with 3D terrain.
 9. A heatmap built from imported data.
 
+== Changelog ==
+
+= 2.0.8 =
+* Adding option to set mobile zoom separate from standard zoom
 = 2.0.7 =
 * Security fix for ACF Photo Gallery (credit to Dreni)
 = 2.0.6 =
