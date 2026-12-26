@@ -9,14 +9,14 @@
  * that starts the plugin.
  *
  * @link              https://mapster.me
- * @since             2.0.9
+ * @since             2.0.10
  * @package           Mapster_Wordpress_Maps
  *
  * @wordpress-plugin
  * Plugin Name:       Mapster WP Maps
  * Plugin URI:        https://wpmaps.mapster.me/
  * Description:       Mapster WP Maps is the smoothest, easiest way to make maps for your site. No API keys required.
- * Version:           2.0.9
+ * Version:           2.0.10
  * Author:            Mapster Technology Inc
  * Author URI:        https://mapster.me
  * License:           GPL-2.0+
@@ -50,7 +50,7 @@ For version numbers, update in this file at top and in definition; update in REA
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define( 'MAPSTER_WORDPRESS_MAPS_VERSION', '2.0.9' );
+define( 'MAPSTER_WORDPRESS_MAPS_VERSION', '2.0.10' );
 define( 'MAPSTER_LOCAL_TESTING', ( get_bloginfo( 'name' ) == "Mapster Wordpress Maps Development" ? true : false ) );
 /**
  * Freemius loading and integration
@@ -78,6 +78,10 @@ if ( function_exists( 'mwm_fs' ) ) {
                     'has_premium_version' => true,
                     'has_addons'          => false,
                     'has_paid_plans'      => true,
+                    'trial'               => array(
+                        'days'               => 4,
+                        'is_require_payment' => false,
+                    ),
                     'menu'                => array(
                         'slug'    => 'wordpress-maps-settings',
                         'contact' => false,

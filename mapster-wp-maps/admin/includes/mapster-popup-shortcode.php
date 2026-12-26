@@ -3,7 +3,10 @@
 $path = preg_replace( '/wp-content.*$/', '', __DIR__ );
 include $path . 'wp-load.php';
 $feature_id = $_GET["feature_id"];
-$popup_id = $_GET["popup_id"];
+$popup_id = absint( $_GET["popup_id"] ?? 0 );
+if ( !$popup_id || get_post_type( $popup_id ) !== 'mapster-wp-popup' ) {
+    die;
+}
 ?>
 <head>
  <?php 
@@ -19,7 +22,7 @@ $body_background_color = get_field( 'body', $popup_id );
 
  body {
    background: <?php 
-echo $body_background_color;
+echo esc_html( $body_background_color );
 ?> !important;
  }
  #mapster-popup-shortcode-footer div {

@@ -868,6 +868,9 @@ class Mapster_Wordpress_Maps_Admin_API {
             $minimized_polygon_data = array();
             $categories = array();
             $feature_ids_to_load = array();
+            // Not yet implemented on the client (SDK/Mapmaker never read all_features or
+            // request progressive batches), so the flag is ignored for now -- turning it on
+            // would otherwise leave $feature_ids_to_load empty and silently drop every feature.
             $progressive_map = false;
             $returnSdk = ( isset( $params['sdk'] ) ? true : false );
             $testdata = false;
